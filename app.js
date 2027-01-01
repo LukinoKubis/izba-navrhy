@@ -12,7 +12,7 @@ const icons = {
   eye:'M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
   top:'M3 3h18v18H3zM11 3v7m0 6v5m0-10h5',
   door:'M4 21V3h14v18M4 3l10 3v16L4 20m7-8v2m4 7h6',
-  close:'M6 6l12 12M6 18L18 6',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7'
+  close:'M6 6l12 12M6 18L18 6',photo:'M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 5M15.5 9.2v.1',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7'
 }
 for (const b of document.querySelectorAll('[data-icon]')) {
   b.insertAdjacentHTML('afterbegin', `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[b.dataset.icon]}"/></svg>`)
@@ -433,6 +433,7 @@ function resetInput() {
 pad.onlostpointercapture = pad.onpointercancel = pad.onpointerup = resetInput
 window.addEventListener('blur',resetInput)
 window.addEventListener('keydown',e=>{
+  if($('#gallery').open) return
   if(e.key==='Escape') panel(false)
   if(above || e.target.matches('select') || e.altKey || e.ctrlKey || e.metaKey) return
   if(/^(Key[WASD]|Arrow(Up|Down|Left|Right))$/.test(e.code)) {
@@ -452,6 +453,17 @@ function panel(show) {
 }
 $('#prices').onclick = ()=>panel($('#panel').hidden)
 $('#close').onclick = ()=>panel(false)
+$('#photos').onclick = ()=>{
+  const code = $('#code').textContent, url = `./kolaze/${code}.webp`, img = $('#gallery img')
+  $('#gname').textContent = `${code} ${$('#name').textContent}`
+  $('#gallery a').href = url
+  if(img.getAttribute('src')!==url) { img.removeAttribute('src'); img.src = url }
+  img.alt = `Koláž návrhu ${code}: pohľady, pôdorys a zoznam nábytku`
+  resetInput()
+  $('#gallery').showModal()
+}
+$('#gclose').onclick = ()=>$('#gallery').close()
+$('#gallery').onclick = e=>{ if(e.target===e.currentTarget) e.currentTarget.close() }
 $('#day').onclick = ()=>{ if(night) { night=false; lighting() } }
 $('#night').onclick = ()=>{ if(!night) { night=true; lighting() } }
 $('#inside').onclick = ()=>view(Object.values(design.kamery)[0])

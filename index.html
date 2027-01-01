@@ -24,6 +24,7 @@
         <button id="day" data-icon="sun" aria-label="Deň">Deň</button>
         <button id="night" data-icon="moon" aria-label="Večer">Večer</button>
       </div>
+      <button class="card" id="photos" data-icon="photo" aria-label="Obrázky návrhu" aria-haspopup="dialog">Obrázky</button>
       <button class="card" id="prices" data-icon="list" aria-label="Nábytok a ceny" aria-expanded="false" aria-controls="panel">Nábytok a ceny</button>
     </div>
   </header>
@@ -34,6 +35,10 @@
     <p id="note"></p>
     <p id="hint">Ťahaním sa rozhliadnete. Na chôdzu použite smerový ovládač, šípky alebo WASD. Priblížte kolieskom alebo dvoma prstami. Ťuknutím otvoríte dvere a zásuvky.</p>
   </aside>
+  <dialog id="gallery" aria-labelledby="gname">
+    <div class="row"><h2 id="gname"></h2><button id="gclose" data-icon="close" aria-label="Zavrieť obrázky"></button></div>
+    <a target="_blank" rel="noopener" aria-label="Otvoriť koláž v plnej veľkosti"><img alt=""></a>
+  </dialog>
   <div id="status" role="status" class="card"><span>Načítavam…</span><progress max="100" value="0"></progress><button hidden>Skúsiť znova</button></div>
   <button id="stick" aria-label="Chôdza ťahaním" title="Chôdza"><i></i></button>
   <footer>
