@@ -20,7 +20,13 @@ header,footer{position:fixed;left:max(var(--pad),env(safe-area-inset-left));righ
 header{top:max(var(--pad),env(safe-area-inset-top));align-items:flex-start;justify-content:space-between;gap:8px}
 .actions,.tools{gap:10px}
 .location{width:min(275px,40vw)}
-.location select{display:block;width:100%;padding:0 8px;text-overflow:ellipsis}
+.location select,#kombi select{display:block;width:100%;padding:0 8px;text-overflow:ellipsis}
+#kombi{position:absolute;top:calc(100% + 8px);left:0;width:min(275px,100%);max-height:calc(100dvh - 380px);overflow:auto}
+#kombi summary{padding:10px 8px;font-size:14px;font-weight:600;cursor:pointer}
+#kombi[open] summary{border-bottom:1px solid var(--line)}
+#kombi label{display:block;padding:6px 8px 0;font-size:12px;font-weight:600;color:#526a80}
+#kombi label+label{border-top:1px solid var(--line)}
+#kombi select{color:var(--ink);padding:0}
 #room{font-size:17px;font-weight:700}
 #layout{color:#526a80;border-top:1px solid var(--line);border-radius:0;font-weight:500}
 footer{bottom:max(var(--pad),env(safe-area-inset-bottom));display:grid;justify-items:center;gap:12px}
@@ -59,6 +65,7 @@ progress{accent-color:var(--ink)}
  .actions button,.tools>button{font-size:0;gap:0;padding:0 12px}
  .actions>button,.tools>button{width:52px}
  .location{width:calc(100% - 226px);max-width:270px}
+ header:has(#kombi:not([hidden])) .location{width:calc(100% - 168px)}
  #room{font-size:15px}
  #layout{font-size:13px}
  .tools{width:100%;justify-content:center}
@@ -71,7 +78,11 @@ progress{accent-color:var(--ink)}
  aside{top:auto;bottom:0;right:0;width:min(100%,380px);max-height:65dvh}
  #panel{padding-bottom:max(12px,env(safe-area-inset-bottom))}
 }
+@media(max-width:740px) and (min-height:700px){
+ header:has(#kombi:not([hidden]))~#status{top:55%}
+}
 @media(max-height:500px){
+ #kombi{max-height:calc(100dvh - 285px)}
  footer{display:flex;justify-content:flex-end;gap:6px}
  .tools{width:auto}
  nav{width:min(36vw,330px)}

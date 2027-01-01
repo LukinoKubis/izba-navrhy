@@ -33,7 +33,7 @@ orbit.addEventListener('change', redraw)
 const draco = new DRACOLoader().setDecoderPath('./lib/libs/draco/gltf/').setWorkerLimit(mobile ? 2 : 3)
 const loader = new GLTFLoader().setDRACOLoader(draco)
 const V = T.Vector3, clamp = T.MathUtils.clamp
-let data, entries, current, design, bundle, pending, night = false, above = false
+let data, entries, current, design, bundle, choices = [], night = false, above = false
 let frame, lastTime, flight
 function resize() {
   renderer.setPixelRatio(Math.min(devicePixelRatio,mobile ? 1.5 : 2))
@@ -94,9 +94,9 @@ function mirrors(b,faces) {
     const reflect = mirror.onBeforeRender
     mirror.onBeforeRender = function(...args) {
       // Exclude other reflectors from this pass to avoid recursive renders.
-      for(const m of b.mirrors) m.visible = false
+      for(const m of bundle.mirrors) m.visible = false
       reflect.apply(this,args)
-      for(const m of b.mirrors) m.visible = true
+      for(const m of bundle.mirrors) m.visible = true
     }
     mesh.add(mirror)
     b.mirrors.push(mirror)
@@ -128,14 +128,28 @@ function prepare(b) {
       combine:T.MixOperation, reflectivity:info.kov ? .5 : .08
     })
     node.material = mat
-    b.materials.push({mat,base:mat.color.clone(),lamp:info.svieti,
+    b.materials.push({mat,name,map:mat.map,maps:b.maps,base:mat.color.clone(),lamp:info.svieti,
       glossy:!mirror && (info.kov || info.drs<.35), baked:!vertex && !mirror})
   })
   mirrors(b,faces)
+}
+
+function roomBundle() {
+  const b = {root:new T.Group(),slots:[],parts:new Map(),hidden:[],mirrors:[],materials:[],vertex:[]}
   b.cube = new T.WebGLCubeRenderTarget(mobile ? 128 : 256,{type:T.HalfFloatType})
   b.probe = new T.CubeCamera(.04,120,b.cube)
   b.probe.position.fromArray(design.stred)
   scene.add(b.root)
+  return b
+}
+
+function refresh() {
+  const b = bundle, models = b.slots.map(s=>s.model).filter(Boolean)
+  for(const key of ['hidden','mirrors','materials']) b[key] = models.flatMap(m=>m[key])
+  b.vertex = models.flatMap(m=>[...m.vertex])
+  b.parts = new Map(models.flatMap(m=>[...m.parts]))
+  updateParts()
+  lighting()
 }
 
 function lighting() {
@@ -146,9 +160,12 @@ function lighting() {
   const b = bundle
   if(!b) return
   for(const g of b.vertex) g.setAttribute('color',g.attributes[night ? '_vecer' : '_den'])
-  for(const {mat,base,lamp,baked,glossy} of b.materials) {
-    mat.color.copy(base).multiplyScalar(lamp && night ? 5 : 1)
-    if(baked) mat.lightMap = b.maps[+night]
+  const paint = choices.find(o=>o?.farba)?.farba
+  for(const {mat,name,map,maps,base,lamp,baked,glossy} of b.materials) {
+    const painted = paint && name==='Dvere'
+    if(mat.map!==(painted ? null : map)) { mat.map = painted ? null : map; mat.needsUpdate = true }
+    mat.color.copy(painted ? new T.Color(paint) : base).multiplyScalar(lamp && night ? 5 : 1)
+    if(baked) mat.lightMap = maps[+night]
     if(glossy) { mat.envMap = null; mat.needsUpdate = true }
   }
   for(const n of b.hidden) n.visible = true
@@ -170,7 +187,6 @@ function dispose(b) {
   for(const m of b.mirrors) m.dispose()
   for(const {mat} of b.materials) mat.dispose()
   for(const t of b.textures) { t.dispose(); t.image?.close?.() }
-  b.cube?.dispose()
   renderer.renderLists.dispose()
 }
 
@@ -186,19 +202,50 @@ function error(message,retry) {
   $('#status button').hidden = false
   $('#status button').onclick = retry
 }
-async function load(id) {
-  pending?.abort()
-  const controller = pending = new AbortController()
-  const b = {maps:[],textures:new Set(),materials:[],vertex:new Set(),mirrors:[],parts:new Map(),hidden:[]}
-  dispose(bundle)
-  bundle = null
-  updateParts()
-  $('#status').hidden = false
+function status() {
+  const {slots} = bundle
+  const failed = slots.filter(s=>s.failed)
+  if(failed.length) {
+    error('Návrh '+current.id+' sa nepodarilo načítať.',()=>{
+      for(const s of failed) load(s,s.id)
+    })
+    return
+  }
+  const active = slots.filter(s=>s.controller)
+  $('#status').hidden = !active.length
   $('#status button').hidden = true
-  progress(0)
+  $('#status button').onclick = null
+  if(active.length) progress(active.reduce((sum,s)=>sum+s.progress,0)/active.length)
+}
+
+function showChoice(slot) {
+  if(bundle.focus!==slot) return
+  bundle.focus = null
+  const pair = design.kamery[slot.group.pohlad]
+  if(!above && pair) view(pair)
+}
+
+async function load(slot,id) {
+  slot.controller?.abort()
+  slot.controller = null
+  slot.failed = false
+  slot.id = id
+  if(slot.model?.id===id) {
+    status()
+    showChoice(slot)
+    return
+  }
+  const controller = slot.controller = new AbortController()
+  const {signal} = controller
+  const b = {id,maps:[],textures:new Set(),materials:[],vertex:new Set(),mirrors:[],parts:new Map(),hidden:[]}
+  function report(value) {
+    slot.progress = value
+    status()
+  }
+  report(0)
   const sizes = [4e6,250000,250000], counts = [0,0,0]
   async function download(suffix,i) {
-    const response = await fetch('./modely/'+encodeURIComponent(id)+suffix,{signal:controller.signal})
+    const response = await fetch('./modely/'+encodeURIComponent(id)+suffix,{signal})
     if(!response.ok) throw Error(response.status)
     sizes[i] = +response.headers.get('content-length') || sizes[i]
     const reader = response.body.getReader(), chunks = []
@@ -207,22 +254,24 @@ async function load(id) {
       if(done) break
       counts[i]+=value.length
       chunks.push(value)
-      if(controller===pending) progress(Math.min(90,90*counts.reduce((a,b)=>a+b)/sizes.reduce((a,b)=>a+b)))
+      if(!signal.aborted) report(Math.min(90,90*counts.reduce((a,b)=>a+b)/sizes.reduce((a,b)=>a+b)))
     }
     return new Blob(chunks,{type:i ? 'image/webp' : 'model/gltf-binary'})
   }
   try {
     const [model,...maps] = await Promise.all(['.glb','_den.webp','_vecer.webp'].map(download))
-    if(controller!==pending) return
-    progress(92)
-    b.root = (await loader.parseAsync(await model.arrayBuffer(),'./modely/')).scene
+    if(signal.aborted) return
+    report(92)
+    const buffer = await model.arrayBuffer()
+    if(signal.aborted) return
+    b.root = (await loader.parseAsync(buffer,'./modely/')).scene
     b.root.traverse(n=>{
       if(!n.isMesh) return
       for(const t of Object.values(n.material)) if(t?.isTexture) b.textures.add(t)
       n.material.dispose()
     })
     for(const blob of maps) {
-      if(controller!==pending) return dispose(b)
+      if(signal.aborted) return dispose(b)
       const t = new T.Texture(await createImageBitmap(blob,{colorSpaceConversion:'none'}))
       t.channel = 1
       t.flipY = false
@@ -231,23 +280,26 @@ async function load(id) {
       b.maps.push(t)
       b.textures.add(t)
     }
-    if(controller!==pending) return dispose(b)
-    progress(98)
+    if(signal.aborted) return dispose(b)
+    report(98)
     prepare(b)
-    bundle = b
-    lighting()
-    updateParts()
-    progress(100)
-    redraw()
-    requestAnimationFrame(()=>{ if(bundle===b) $('#status').hidden = true })
   } catch(e) {
     dispose(b)
-    if(controller!==pending) return
+    if(signal.aborted) return
     controller.abort()
-    bundle = null
+    slot.controller = null
+    slot.failed = true
     console.warn(e)
-    error('Návrh '+id+' sa nepodarilo načítať.',()=>load(id))
+    status()
+    return
   }
+  dispose(slot.model)
+  slot.model = b
+  slot.controller = null
+  bundle.root.add(b.root)
+  refresh()
+  status()
+  showChoice(slot)
 }
 
 const keys = new Set(), pointers = new Map(), stick = new T.Vector2()
@@ -470,38 +522,75 @@ $('#inside').onclick = ()=>view(Object.values(design.kamery)[0])
 $('#above').onclick = overhead
 
 function options(selector,items,value,select) {
-  const el = $(selector)
+  const el = typeof selector==='string' ? $(selector) : selector
   el.replaceChildren(...items.map(i=>new Option(i.nazov,i.id)))
   el.value = value
   el.onchange = ()=>{ select(el.value); el.blur() }
 }
-function choose(id) {
+function choose(id,...ids) {
   const entry = entries.find(e=>e.id===id) || entries[0]
-  const {room,layout} = entry
   id = entry.id
-  if(location.hash!=='#'+encodeURIComponent(id)) history.replaceState(null,'','#'+encodeURIComponent(id))
-  if(current===entry) return
-  current = entry
   design = data.navrhy[id]
+  const groups = design.kombi || []
+  const next = groups.map(({moznosti},i)=>moznosti.find(o=>o.id===ids[i]) || moznosti[0])
+  const hash = '#'+[id,...next.map(o=>o?.id || '')].map(encodeURIComponent).join('.')
+  if(location.hash!==hash) history.replaceState(null,'',hash)
+  const initial = current!==entry
+  const previous = choices
+  if(!initial && next.every((o,i)=>o===previous[i])) return
+  choices = next
+  if(initial) {
+    current = entry
+    if(bundle) {
+      for(const s of bundle.slots) {
+        s.controller?.abort()
+        dispose(s.model)
+      }
+      bundle.root.removeFromParent()
+      bundle.cube.dispose()
+    }
+    bundle = roomBundle()
+    updateParts()
+    setup(entry)
+    const base = {}
+    bundle.slots.push(base)
+    load(base,design.kombi ? id+'_zaklad' : id)
+  }
+  groups.forEach((group,i)=>{
+    if(!initial && previous[i]===next[i]) return
+    const option = next[i]
+    if(initial) {
+      const label = document.createElement('label'), menu = document.createElement('select')
+      label.append(group.nazov,menu)
+      $('#volby').append(label)
+      bundle.slots.push({group,menu})
+      menu.disabled = !option
+      options(menu,group.moznosti,option?.id,v=>choose(id,...choices.map((o,j)=>j===i ? v : o?.id)))
+    }
+    if(!option) return
+    const slot = bundle.slots[i+1]
+    slot.menu.value = option.id
+    if(group.farby) { // colour only, no model to load
+      if(!initial) { lighting(); bundle.focus = slot; showChoice(slot) }
+      return
+    }
+    if(!initial) bundle.focus = slot
+    load(slot,id+'_'+group.id+'-'+option.id)
+  })
+  prices()
+}
+function setup({room,layout,id}) {
+  $('#photos').hidden = !!design.kombi
+  $('#kombi').hidden = !design.kombi
+  $('#volby').replaceChildren()
+  $('#kombi').open = innerWidth>740
   document.title = design.nazov+' · '+room.nazov
   options('#room',data.izby,room.id,v=>navigate(entries.find(e=>e.room.id===v).id))
   options('#layout',room.rozlozenia,layout.id,v=>navigate(room.rozlozenia.find(l=>l.id===v).navrhy[0]))
   options('#design',layout.navrhy.map(id=>({id,nazov:id+' · '+data.navrhy[id].nazov})),id,navigate)
   $('#code').textContent = id
   $('#name').textContent = design.nazov
-  $('#sum').textContent = design.cena
   $('#note').textContent = design.pozn || ''
-  $('ul').replaceChildren(...design.nabytok.map(({n,c,u})=>{
-    const row = document.createElement('li'), cost = document.createElement('span')
-    if(/^https?:\/\//i.test(u)) {
-      const link = document.createElement('a')
-      Object.assign(link,{href:u,rel:'noopener',target:'_blank',textContent:n+' ↗'})
-      row.append(link)
-    } else row.append(n)
-    cost.textContent = c
-    row.append(cost)
-    return row
-  }))
   $('#views').replaceChildren(...Object.entries(design.kamery).map(([name,pair])=>{
     const button = document.createElement('button')
     button.textContent = button.ariaLabel = name
@@ -524,15 +613,34 @@ function choose(id) {
   }
   for(const [selector,step] of [['#prev',-1],['#next',1]]) {
     $(selector).disabled = entries.length<2
-    $(selector).onclick = ()=>navigate(entries[(entries.indexOf(entry)+step+entries.length)%entries.length].id)
+    $(selector).onclick = ()=>navigate(entries[(entries.indexOf(current)+step+entries.length)%entries.length].id)
   }
   view(Object.values(design.kamery)[0],false)
-  load(id)
+}
+function prices() {
+  const items = design.nabytok.concat(choices.flatMap(o=>o?.nabytok || []))
+  const cents = items.reduce((sum,item)=>sum+(item.bez ? 0 : Math.round((item.e || 0)*100)),0)
+  $('#sum').textContent = design.kombi ? (cents/100).toLocaleString('sk-SK',{
+    minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:true
+  }).replace(/\s/g,' ')+' €' : design.cena
+  $('ul').replaceChildren(...items.map(({n,c,u})=>{
+    const row = document.createElement('li'), cost = document.createElement('span')
+    if(/^https?:\/\//i.test(u)) {
+      const link = document.createElement('a')
+      Object.assign(link,{href:u,rel:'noopener',target:'_blank',textContent:n+' ↗'})
+      row.append(link)
+    } else row.append(n)
+    cost.textContent = c
+    row.append(cost)
+    return row
+  }))
 }
 function navigate(id) { location.hash = encodeURIComponent(id) }
 function route() {
-  try { choose(decodeURIComponent(location.hash.slice(1))) }
-  catch(e) { if(e instanceof URIError) choose(''); else throw e }
+  choose(...location.hash.slice(1).split('.').map(value=>{
+    try { return decodeURIComponent(value) }
+    catch { return '' }
+  }))
 }
 async function start() {
   $('#inside').disabled = $('#above').disabled = $('#open').disabled = true

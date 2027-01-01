@@ -51,6 +51,13 @@
    "nazov": "Spálňa",
    "rozlozenia": [
     {
+     "id": "K",
+     "nazov": "K: Poskladaj si spálňu",
+     "navrhy": [
+      "K"
+     ]
+    },
+    {
      "id": "F",
      "nazov": "F: Toaletný kútik s LED zrkadlom",
      "navrhy": [
@@ -3174,6 +3181,451 @@
      ]
     ]
    }
+  },
+  "K": {
+   "nazov": "Poskladaj si spálňu",
+   "cena": "",
+   "pozn": "Vyber si stenu za telkou, skriňu a stenu za posteľou, súčet sa prepočíta. Nie je v ňom podlaha, televízor, dekorácie, lepidlo, montáž ani náter dverí a okna. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   },
+   "nabytok": [
+    {
+     "n": "Koberec ELIO 3, 160 × 230",
+     "c": "94,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-elio-3-160-230cm-kremov-007759055901",
+     "e": 94.99
+    },
+    {
+     "n": "Závesy Solar béžové, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-bezovy/10166514/",
+     "e": 55.98
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/",
+     "e": 33.5
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/",
+     "e": 428.74,
+     "bez": 1
+    }
+   ],
+   "kombi": [
+    {
+     "id": "tv",
+     "nazov": "Stena za telkou",
+     "pohlad": "Televízor",
+     "moznosti": [
+      {
+       "id": "ram",
+       "nazov": "Svetlá ľanová tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Caselio Linen, krémovobiela, 3 rolky (Hornbach)",
+         "c": "221,85 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-blanc-dore-0-53-x-10-05-m/12726802/",
+         "e": 221.85
+        }
+       ]
+      },
+      {
+       "id": "lamely",
+       "nazov": "Dubové lamely",
+       "nabytok": [
+        {
+         "n": "Lamelové panely dub, 3 ks (Hornbach)",
+         "c": "147,00 €",
+         "u": "https://www.hornbach.sk/p/akusticky-panel-2600x560x18-mm-dub-natur/12021858/",
+         "e": 147.0
+        }
+       ]
+      },
+      {
+       "id": "calun",
+       "nazov": "Čalúnené panely",
+       "nabytok": [
+        {
+         "n": "Panely Mollis, krémová taupe, 17 ks (Hornbach)",
+         "c": "194,65 €",
+         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
+         "e": 194.65
+        }
+       ]
+      },
+      {
+       "id": "mramor",
+       "nazov": "Svetlý mramor",
+       "nabytok": [
+        {
+         "n": "Mramorový obklad sivo-biely, 2 rolky (Hornbach)",
+         "c": "69,90 €",
+         "u": "https://www.hornbach.sk/p/samolepiaci-obklad-na-stenu-mramor-sivo-biely-120x280-cm/12908102/",
+         "e": 69.9
+        }
+       ]
+      },
+      {
+       "id": "tmava",
+       "nazov": "Cínovosivá tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Caselio Linen, cínovosivá, 3 rolky (Hornbach)",
+         "c": "209,85 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-gris-etain-0-53-x-10-05-m/12726800/",
+         "e": 209.85
+        }
+       ]
+      },
+      {
+       "id": "farba",
+       "nazov": "Sivobéžová tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Vavex, sivobéžová látka, 3 rolky (Hornbach)",
+         "c": "74,97 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-vavex-a71004-textilny-vzhlad-sivobezova-0-53-x-10-m/12325163/",
+         "e": 74.97
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sk",
+     "nazov": "Skriňa a nábytok",
+     "pohlad": "Skriňa",
+     "moznosti": [
+      {
+       "id": "nz",
+       "nazov": "NESSIE kašmír so zrkadlom",
+       "nabytok": [
+        {
+         "n": "Skriňa NESSIE 150 × 213, zrkadlo",
+         "c": "485,00 €",
+         "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-zrkadlo-150cm",
+         "e": 485.0
+        },
+        {
+         "n": "Toaletný stolík NESSIE + LED zrkadlo",
+         "c": "144,00 €",
+         "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-kremovy-zlaty-zrkadlo-led-okruhle",
+         "e": 144.0
+        },
+        {
+         "n": "Taburetka BALI, tmavosivá",
+         "c": "26,99 €",
+         "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701",
+         "e": 26.99
+        },
+        {
+         "n": "Závesný TV stolík NESSIE 180",
+         "c": "170,00 €",
+         "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-kremovy-zlata-lista-180cm",
+         "e": 170.0
+        }
+       ]
+      },
+      {
+       "id": "nk",
+       "nazov": "NESSIE kašmír",
+       "nabytok": [
+        {
+         "n": "Skriňa NESSIE 150 × 213",
+         "c": "466,00 €",
+         "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-150cm",
+         "e": 466.0
+        },
+        {
+         "n": "Toaletný stolík NESSIE + LED zrkadlo",
+         "c": "144,00 €",
+         "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-kremovy-zlaty-zrkadlo-led-okruhle",
+         "e": 144.0
+        },
+        {
+         "n": "Taburetka BALI, krémová",
+         "c": "26,99 €",
+         "u": "https://www.moebelix.sk/p/based-taburetka-bali-kremov-000277002704",
+         "e": 26.99
+        },
+        {
+         "n": "Závesný TV stolík NESSIE 180",
+         "c": "170,00 €",
+         "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-kremovy-zlata-lista-180cm",
+         "e": 170.0
+        }
+       ]
+      },
+      {
+       "id": "ez",
+       "nazov": "EMA biela, zrkadlové dvere",
+       "nabytok": [
+        {
+         "n": "Posuvná skriňa EMA 150 × 215, zrkadlá",
+         "c": "427,00 €",
+         "u": "https://najlepsinabytok.sk/satnikova-skrina-s-posuvnymi-dverami-ema-biela-zrkadla-150-cm",
+         "e": 427.0
+        },
+        {
+         "n": "Toaletný stolík NESSIE + LED zrkadlo, biely",
+         "c": "166,00 €",
+         "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-biely-lesk-strieborny-konzola-zrkadlo",
+         "e": 166.0
+        },
+        {
+         "n": "Taburetka BALI, tmavosivá",
+         "c": "26,99 €",
+         "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701",
+         "e": 26.99
+        },
+        {
+         "n": "Závesný TV stolík NESSIE 180, biely",
+         "c": "206,00 €",
+         "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-biely-lesk-strieborny-180cm",
+         "e": 206.0
+        }
+       ]
+      },
+      {
+       "id": "eb",
+       "nazov": "EMA biela",
+       "nabytok": [
+        {
+         "n": "Posuvná skriňa EMA 150 × 215",
+         "c": "373,00 €",
+         "u": "https://najlepsinabytok.sk/satnikova-skrina-s-posuvnymi-dverami-ema-biela-150-cm",
+         "e": 373.0
+        },
+        {
+         "n": "Toaletný stolík NESSIE + LED zrkadlo, biely",
+         "c": "166,00 €",
+         "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-biely-lesk-strieborny-konzola-zrkadlo",
+         "e": 166.0
+        },
+        {
+         "n": "Taburetka BALI, tmavosivá",
+         "c": "26,99 €",
+         "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701",
+         "e": 26.99
+        },
+        {
+         "n": "Závesný TV stolík NESSIE 180, biely",
+         "c": "206,00 €",
+         "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-biely-lesk-strieborny-180cm",
+         "e": 206.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "po",
+     "nazov": "Stena za posteľou",
+     "pohlad": "Posteľ",
+     "moznosti": [
+      {
+       "id": "krem",
+       "nazov": "Svetlá ľanová tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Caselio Linen, krémovobiela, 2 rolky (Hornbach)",
+         "c": "147,90 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-blanc-dore-0-53-x-10-05-m/12726802/",
+         "e": 147.9
+        }
+       ]
+      },
+      {
+       "id": "biela",
+       "nazov": "Biela látková tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Heritage Uni, biela látka, 2 rolky (Hornbach)",
+         "c": "95,12 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-uni-biela-10-05x0-53m-heritage/12054333/",
+         "e": 95.12
+        }
+       ]
+      },
+      {
+       "id": "sbez",
+       "nazov": "Sivobéžová tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Vavex, sivobéžová látka, 2 rolky (Hornbach)",
+         "c": "49,98 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-vavex-a71004-textilny-vzhlad-sivobezova-0-53-x-10-m/12325163/",
+         "e": 49.98
+        }
+       ]
+      },
+      {
+       "id": "cin",
+       "nazov": "Cínovosivá tapeta",
+       "nabytok": [
+        {
+         "n": "Tapeta Caselio Linen, cínovosivá, 2 rolky (Hornbach)",
+         "c": "139,90 €",
+         "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-gris-etain-0-53-x-10-05-m/12726800/",
+         "e": 139.9
+        }
+       ]
+      },
+      {
+       "id": "pk",
+       "nazov": "Svetlé čalúnené panely",
+       "nabytok": [
+        {
+         "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
+         "c": "229,00 €",
+         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
+         "e": 229.0
+        }
+       ]
+      },
+      {
+       "id": "pt",
+       "nazov": "Tmavšie čalúnené panely",
+       "nabytok": [
+        {
+         "n": "Panely Mollis, taupe, 20 ks (Hornbach)",
+         "c": "204,00 €",
+         "u": "https://www.hornbach.sk/p/caluneny-nastenny-panel-fancy-30x60-cm-taupe/10533313/",
+         "e": 204.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dv",
+     "nazov": "Dvere a okno",
+     "farby": 1,
+     "pohlad": "Od radiátora",
+     "moznosti": [
+      {
+       "id": "biela",
+       "nazov": "Biele",
+       "nabytok": [],
+       "farba": "#f1efea"
+      },
+      {
+       "id": "kasmir",
+       "nazov": "Kašmírové",
+       "nabytok": [],
+       "farba": "#d3c6b6"
+      },
+      {
+       "id": "antracit",
+       "nazov": "Antracitové",
+       "nabytok": [],
+       "farba": "#4b4a4b"
+      },
+      {
+       "id": "drevo",
+       "nazov": "Drevo ako teraz",
+       "nabytok": []
+      }
+     ]
+    }
+   ]
   }
  }
 }
