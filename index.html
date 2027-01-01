@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Návrhy izieb</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/"}}
+  </script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <canvas tabindex="0" aria-label="3D prehliadka izby" aria-describedby="hint"></canvas>
+  <header>
+    <div class="location card">
+      <select id="room" aria-label="Izba"></select>
+      <select id="layout" aria-label="Rozloženie"></select>
+    </div>
+    <div class="actions">
+      <div class="card group">
+        <button id="day" data-icon="sun" aria-label="Deň">Deň</button>
+        <button id="night" data-icon="moon" aria-label="Večer">Večer</button>
+      </div>
+      <button class="card" id="prices" data-icon="list" aria-label="Nábytok a ceny" aria-expanded="false" aria-controls="panel">Nábytok a ceny</button>
+    </div>
+  </header>
+  <aside class="card" id="panel" hidden aria-label="Nábytok a ceny">
+    <div class="row"><h2>Nábytok a ceny</h2><button id="close" data-icon="close" aria-label="Zavrieť panel"></button></div>
+    <ul></ul>
+    <div class="row"><strong>Spolu</strong><strong id="sum"></strong></div>
+    <p id="note"></p>
+    <p id="hint">Ťahaním sa rozhliadnete. Na chôdzu použite smerový ovládač, šípky alebo WASD. Priblížte kolieskom alebo dvoma prstami. Ťuknutím otvoríte dvere a zásuvky.</p>
+  </aside>
+  <div id="status" role="status" class="card"><span>Načítavam…</span><progress max="100" value="0"></progress><button hidden>Skúsiť znova</button></div>
+  <button id="stick" aria-label="Chôdza ťahaním" title="Chôdza"><i></i></button>
+  <footer>
+    <div class="tools">
+      <div class="card group">
+        <button id="inside" data-icon="eye" aria-label="V izbe">V izbe</button>
+        <button id="above" data-icon="top" aria-label="Zhora">Zhora</button>
+      </div>
+      <div id="views" class="card group" aria-label="Pohľady"></div>
+      <button class="card" id="open" data-icon="door"><span>Otvoriť všetko</span></button>
+    </div>
+    <nav class="card" aria-label="Návrhy">
+      <button id="prev" data-icon="prev" aria-label="Predošlý návrh"></button>
+      <div class="choice"><b id="code"></b><strong id="name"></strong><select id="design" aria-label="Návrh"></select></div>
+      <button id="next" data-icon="next" aria-label="Ďalší návrh"></button>
+    </nav>
+  </footer>
+</body>
+</html>
