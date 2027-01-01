@@ -477,7 +477,7 @@ function options(selector,items,value,select) {
 }
 function choose(id) {
   const entry = entries.find(e=>e.id===id) || entries[0]
-  const {room} = entry
+  const {room,layout} = entry
   id = entry.id
   if(location.hash!=='#'+encodeURIComponent(id)) history.replaceState(null,'','#'+encodeURIComponent(id))
   if(current===entry) return
@@ -485,16 +485,8 @@ function choose(id) {
   design = data.navrhy[id]
   document.title = design.nazov+' · '+room.nazov
   options('#room',data.izby,room.id,v=>navigate(entries.find(e=>e.room.id===v).id))
-  for(const selector of ['#layout','#design']) {
-    options(selector,[],'',navigate)
-    $(selector).replaceChildren(...room.rozlozenia.map(l=>{
-      const group = document.createElement('optgroup')
-      group.label = l.nazov
-      group.append(...l.navrhy.map(n=>new Option(n+' · '+data.navrhy[n].nazov,n)))
-      return group
-    }))
-    $(selector).value = id
-  }
+  options('#layout',room.rozlozenia,layout.id,v=>navigate(room.rozlozenia.find(l=>l.id===v).navrhy[0]))
+  options('#design',layout.navrhy.map(id=>({id,nazov:id+' · '+data.navrhy[id].nazov})),id,navigate)
   $('#code').textContent = id
   $('#name').textContent = design.nazov
   $('#sum').textContent = design.cena
