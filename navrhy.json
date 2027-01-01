@@ -57,6 +57,18 @@
       "F1",
       "F2"
      ]
+    },
+    {
+     "id": "H",
+     "nazov": "H: Hotelový štýl",
+     "navrhy": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6"
+     ]
     }
    ]
   }
@@ -2267,6 +2279,898 @@
       1.736,
       1.157,
       2.588
+     ]
+    ]
+   }
+  },
+  "H1": {
+   "nazov": "Ľanový apartmán",
+   "cena": "1 461,31 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa NESSIE 150 × 213, zrkadlo",
+     "c": "485,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-zrkadlo-150cm"
+    },
+    {
+     "n": "Toaletný stolík NESSIE + LED zrkadlo",
+     "c": "144,00 €",
+     "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-kremovy-zlaty-zrkadlo-led-okruhle"
+    },
+    {
+     "n": "Taburetka BALI, tmavosivá",
+     "c": "26,99 €",
+     "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701"
+    },
+    {
+     "n": "Závesný TV stolík NESSIE 180",
+     "c": "170,00 €",
+     "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-kremovy-zlata-lista-180cm"
+    },
+    {
+     "n": "Koberec ELIO 3, 160 × 230",
+     "c": "94,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-elio-3-160-230cm-kremov-007759055901"
+    },
+    {
+     "n": "Tapeta Caselio Linen, krémovobiela, 3 rolky (Hornbach)",
+     "c": "221,85 €",
+     "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-blanc-dore-0-53-x-10-05-m/12726802/"
+    },
+    {
+     "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
+     "c": "229,00 €",
+     "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/"
+    },
+    {
+     "n": "Závesy Solar béžové, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-bezovy/10166514/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   }
+  },
+  "H2": {
+   "nazov": "Dubové lamely",
+   "cena": "1 288,47 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Posuvná skriňa EMA 150 × 215",
+     "c": "373,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-s-posuvnymi-dverami-ema-biela-150-cm"
+    },
+    {
+     "n": "Kreslo PAUL, krémový menčester",
+     "c": "149,00 €",
+     "u": "https://www.moebelix.sk/p/koktailove-kreslo-paul-kremovy-mencester-zoom-000044004701"
+    },
+    {
+     "n": "Závesný TV stolík NESSIE 180, biely",
+     "c": "206,00 €",
+     "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-biely-lesk-strieborny-180cm"
+    },
+    {
+     "n": "Koberec ELIO 3, 160 × 230",
+     "c": "94,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-elio-3-160-230cm-kremov-007759055901"
+    },
+    {
+     "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
+     "c": "229,00 €",
+     "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/"
+    },
+    {
+     "n": "Lamelové panely dub, 3 ks (Hornbach)",
+     "c": "147,00 €",
+     "u": "https://www.hornbach.sk/p/akusticky-panel-2600x560x18-mm-dub-natur/12021858/"
+    },
+    {
+     "n": "Závesy Solar šampaň, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sampan/10166533/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   }
+  },
+  "H3": {
+   "nazov": "Čalúnená suita",
+   "cena": "1 425,11 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa NESSIE 150 × 213",
+     "c": "466,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-150cm"
+    },
+    {
+     "n": "Toaletný stolík NESSIE + LED zrkadlo",
+     "c": "144,00 €",
+     "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-kremovy-zlaty-zrkadlo-led-okruhle"
+    },
+    {
+     "n": "Taburetka BALI, krémová",
+     "c": "26,99 €",
+     "u": "https://www.moebelix.sk/p/based-taburetka-bali-kremov-000277002704"
+    },
+    {
+     "n": "Závesný TV stolík NESSIE 180",
+     "c": "170,00 €",
+     "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-kremovy-zlata-lista-180cm"
+    },
+    {
+     "n": "Koberec FUZZY 3, 160 × 230, sivý",
+     "c": "104,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-fuzzy-3-160-230cm-siv-007759043902"
+    },
+    {
+     "n": "Panely Mollis, krémová taupe, 37 ks (Hornbach)",
+     "c": "423,65 €",
+     "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/"
+    },
+    {
+     "n": "Závesy Solar sivé, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sivy/10166628/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   }
+  },
+  "H4": {
+   "nazov": "Mramor a svetlo",
+   "cena": "1 294,36 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Posuvná skriňa EMA 150 × 215, zrkadlá",
+     "c": "427,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-s-posuvnymi-dverami-ema-biela-zrkadla-150-cm"
+    },
+    {
+     "n": "Toaletný stolík NESSIE + LED zrkadlo, biely",
+     "c": "166,00 €",
+     "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-biely-lesk-strieborny-konzola-zrkadlo"
+    },
+    {
+     "n": "Taburetka BALI, tmavosivá",
+     "c": "26,99 €",
+     "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701"
+    },
+    {
+     "n": "Závesný TV stolík NESSIE 180, biely",
+     "c": "206,00 €",
+     "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-biely-lesk-strieborny-180cm"
+    },
+    {
+     "n": "Koberec FUZZY 3, 160 × 230, sivý",
+     "c": "104,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-fuzzy-3-160-230cm-siv-007759043902"
+    },
+    {
+     "n": "Panely Mollis, taupe, 20 ks (Hornbach)",
+     "c": "204,00 €",
+     "u": "https://www.hornbach.sk/p/caluneny-nastenny-panel-fancy-30x60-cm-taupe/10533313/"
+    },
+    {
+     "n": "Mramorový obklad sivo-biely, 2 rolky (Hornbach)",
+     "c": "69,90 €",
+     "u": "https://www.hornbach.sk/p/samolepiaci-obklad-na-stenu-mramor-sivo-biely-120x280-cm/12908102/"
+    },
+    {
+     "n": "Závesy Solar svetlosivé, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-svetlosivy/10299403/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   }
+  },
+  "H5": {
+   "nazov": "Cínovosivá",
+   "cena": "1 340,27 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa NESSIE 150 × 213, zrkadlo",
+     "c": "485,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-zrkadlo-150cm"
+    },
+    {
+     "n": "Kreslo PAUL, krémový menčester",
+     "c": "149,00 €",
+     "u": "https://www.moebelix.sk/p/koktailove-kreslo-paul-kremovy-mencester-zoom-000044004701"
+    },
+    {
+     "n": "Závesná komoda NESSIE 140",
+     "c": "242,00 €",
+     "u": "https://najlepsinabytok.sk/komoda-nessie-kasmir-kremova-zlata-140cm-zavesna"
+    },
+    {
+     "n": "Koberec ELIO 3, 160 × 230",
+     "c": "94,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-elio-3-160-230cm-kremov-007759055901"
+    },
+    {
+     "n": "Tapeta Caselio Linen, cínovosivá, 4 rolky (Hornbach)",
+     "c": "279,80 €",
+     "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-gris-etain-0-53-x-10-05-m/12726800/"
+    },
+    {
+     "n": "Závesy Solar šampaň, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sampan/10166533/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
+     ]
+    ]
+   }
+  },
+  "H6": {
+   "nazov": "Sivobéžová so zrkadlom",
+   "cena": "1 346,43 €",
+   "pozn": "Súčet je so stenami, závesmi a LED pásom, bez podlahy, televízora, dekorácií a montáže. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Posuvná skriňa EMA 150 × 215",
+     "c": "373,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-s-posuvnymi-dverami-ema-biela-150-cm"
+    },
+    {
+     "n": "Toaletný stolík NESSIE + LED zrkadlo, biely",
+     "c": "166,00 €",
+     "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-biely-lesk-strieborny-konzola-zrkadlo"
+    },
+    {
+     "n": "Taburetka BALI, tmavosivá",
+     "c": "26,99 €",
+     "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701"
+    },
+    {
+     "n": "Závesná komoda NESSIE 140, biela",
+     "c": "282,00 €",
+     "u": "https://najlepsinabytok.sk/zavesna-komoda-nessie-biely-lesk-strieborna-140cm-trojdverova"
+    },
+    {
+     "n": "Koberec FUZZY 3, 160 × 230, sivý",
+     "c": "104,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-fuzzy-3-160-230cm-siv-007759043902"
+    },
+    {
+     "n": "Tapeta Vavex, sivobéžová látka, 3 rolky (Hornbach)",
+     "c": "74,97 €",
+     "u": "https://www.hornbach.sk/p/vliesova-tapeta-vavex-a71004-textilny-vzhlad-sivobezova-0-53-x-10-m/12325163/"
+    },
+    {
+     "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
+     "c": "229,00 €",
+     "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/"
+    },
+    {
+     "n": "Závesy Solar sivé, 2 ks 140 × 245",
+     "c": "55,98 €",
+     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sivy/10166628/"
+    },
+    {
+     "n": "LED pás 10 m, teplá biela (Hornbach)",
+     "c": "33,50 €",
+     "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      1.72,
+      1.34,
+      0.62
+     ],
+     [
+      1.674,
+      1.247,
+      2.617
      ]
     ]
    }
