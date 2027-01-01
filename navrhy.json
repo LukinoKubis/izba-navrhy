@@ -13,6 +13,24 @@
       "A3",
       "A4"
      ]
+    },
+    {
+     "id": "B",
+     "nazov": "B: Posteľ pozdĺž pod šikminou",
+     "navrhy": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+     ]
+    },
+    {
+     "id": "D",
+     "nazov": "D: Podľa tvojho náčrtu",
+     "navrhy": [
+      "D1",
+      "D4"
+     ]
     }
    ]
   }
@@ -499,6 +517,726 @@
       0.723,
       0.669,
       0.174
+     ]
+    ]
+   }
+  },
+  "B1": {
+   "nazov": "Čitateľský kútik",
+   "cena": "494,97 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa TIME 170 (posuvná)",
+     "c": "179,00 €",
+     "u": "https://www.moebelix.sk/p/based-skrina-s-posuvnymi-dverami-time-cenovy-trhak-002427026803"
+    },
+    {
+     "n": "Písací stôl JANNIS 120",
+     "c": "69,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stol-jannis-000431003501"
+    },
+    {
+     "n": "Kreslo RINA",
+     "c": "129,00 €",
+     "u": "https://www.moebelix.sk/p/bessagi-home-kreslo-zo-zamatu-rina-modra-zlat-001692000401"
+    },
+    {
+     "n": "Koberec ISVIND 160 × 230",
+     "c": "99,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-isvind-003958027403"
+    },
+    {
+     "n": "2× polica SKATE 80",
+     "c": "17,98 €",
+     "u": "https://www.moebelix.sk/p/nastenna-polica-skate-80-20-001555006204"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      0.2,
+      1.45,
+      0.92
+     ],
+     [
+      1.842,
+      1.056,
+      1.991
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.3,
+      1.4
+     ],
+     [
+      2.347,
+      0.976,
+      3.158
+     ]
+    ],
+    "Posteľ": [
+     [
+      1.55,
+      1.45,
+      2.45
+     ],
+     [
+      2.464,
+      0.673,
+      0.85
+     ]
+    ],
+    "Stôl": [
+     [
+      1.62,
+      1.4,
+      1.9
+     ],
+     [
+      0.767,
+      0.77,
+      0.204
+     ]
+    ]
+   }
+  },
+  "B2": {
+   "nazov": "Nebeská a olivovník",
+   "cena": "716,90 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa FANO 120",
+     "c": "479,00 €",
+     "u": "https://www.moebelix.sk/p/skrina-s-otocnymi-dverami-fano-dekor-kasmir-dub-001803073508"
+    },
+    {
+     "n": "Písací stôl JANNIS 120",
+     "c": "69,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stol-jannis-000431003501"
+    },
+    {
+     "n": "Komoda ANDREA 68",
+     "c": "49,90 €",
+     "u": "https://www.moebelix.sk/p/based-komoda-andrea-based-001803036102"
+    },
+    {
+     "n": "Koberec MARCUS 160 × 230",
+     "c": "119,00 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-marcus-3-160-230cm-003958012301"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      0.2,
+      1.45,
+      0.92
+     ],
+     [
+      1.842,
+      1.056,
+      1.991
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.3,
+      1.4
+     ],
+     [
+      2.347,
+      0.976,
+      3.158
+     ]
+    ],
+    "Posteľ": [
+     [
+      1.55,
+      1.45,
+      2.45
+     ],
+     [
+      2.464,
+      0.673,
+      0.85
+     ]
+    ],
+    "Stôl": [
+     [
+      1.62,
+      1.4,
+      1.9
+     ],
+     [
+      0.767,
+      0.77,
+      0.204
+     ]
+    ]
+   }
+  },
+  "B3": {
+   "nazov": "Zelená záhrada",
+   "cena": "546,00 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa LEMBO 155",
+     "c": "259,00 €",
+     "u": "https://www.moebelix.sk/p/atnikova-skrina-lembo-002522006501"
+    },
+    {
+     "n": "Písací stôl JANNIS 120",
+     "c": "69,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stol-jannis-000431003501"
+    },
+    {
+     "n": "Nízka komoda ARILA 95",
+     "c": "129,00 €",
+     "u": "https://www.moebelix.sk/p/nizka-komoda-arila-s-95-cm-biela-dub-medov-000657030608"
+    },
+    {
+     "n": "Koberec GIZA 160 × 230",
+     "c": "89,00 €",
+     "u": "https://www.moebelix.sk/p/vonkajsi-koberec-giza-blue-003396036764"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      0.2,
+      1.45,
+      0.92
+     ],
+     [
+      1.842,
+      1.056,
+      1.991
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.3,
+      1.4
+     ],
+     [
+      2.347,
+      0.976,
+      3.158
+     ]
+    ],
+    "Posteľ": [
+     [
+      1.55,
+      1.45,
+      2.45
+     ],
+     [
+      2.464,
+      0.673,
+      0.85
+     ]
+    ],
+    "Stôl": [
+     [
+      1.62,
+      1.4,
+      1.9
+     ],
+     [
+      0.767,
+      0.77,
+      0.204
+     ]
+    ]
+   }
+  },
+  "B4": {
+   "nazov": "Zostava FANO a nebeská",
+   "cena": "909,99 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa FANO 120",
+     "c": "479,00 €",
+     "u": "https://www.moebelix.sk/p/skrina-s-otocnymi-dverami-fano-dekor-kasmir-dub-001803073508"
+    },
+    {
+     "n": "Písací stôl FANO 120",
+     "c": "129,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stolik-fano-s-120-cm-dekor-kasmir-dub-001803073501"
+    },
+    {
+     "n": "Regál FANO 120 cm",
+     "c": "93,99 €",
+     "u": "https://www.moebelix.sk/p/regal-fano-dekor-kasmir-dub-001803073505"
+    },
+    {
+     "n": "Komoda FANO 73",
+     "c": "119,00 €",
+     "u": "https://www.moebelix.sk/p/komoda-fano-dekor-kasmir-dub-001803073509"
+    },
+    {
+     "n": "Koberec GIZA 160 × 230",
+     "c": "89,00 €",
+     "u": "https://www.moebelix.sk/p/vonkajsi-koberec-giza-blue-003396036764"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      0.2,
+      1.45,
+      0.92
+     ],
+     [
+      1.842,
+      1.056,
+      1.991
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.3,
+      1.4
+     ],
+     [
+      2.347,
+      0.976,
+      3.158
+     ]
+    ],
+    "Posteľ": [
+     [
+      1.55,
+      1.45,
+      2.45
+     ],
+     [
+      2.464,
+      0.673,
+      0.85
+     ]
+    ],
+    "Stôl": [
+     [
+      1.62,
+      1.4,
+      1.9
+     ],
+     [
+      0.767,
+      0.77,
+      0.204
+     ]
+    ]
+   }
+  },
+  "D1": {
+   "nazov": "Denim podľa náčrtu",
+   "cena": "634,80 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "2× Skriňa MULTISTAURAUM 45",
+     "c": "198,00 €",
+     "u": "https://www.moebelix.sk/p/skrina-multistauraum-s-45-cm-002427020020"
+    },
+    {
+     "n": "Písací stôl JANNIS 120",
+     "c": "69,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stol-jannis-000431003501"
+    },
+    {
+     "n": "Nízka komoda ARILA 95",
+     "c": "129,00 €",
+     "u": "https://www.moebelix.sk/p/nizka-komoda-arila-s-95-cm-biela-dub-medov-000657030608"
+    },
+    {
+     "n": "Nočný stolík CHOLET",
+     "c": "59,90 €",
+     "u": "https://www.moebelix.sk/p/nocny-stolik-cholet-biela-001749085301"
+    },
+    {
+     "n": "Koberec MARCUS 160 × 230",
+     "c": "119,00 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-marcus-3-160-230cm-003958012301"
+    },
+    {
+     "n": "Zrkadlo LINDBYN 60 × 120 (IKEA)",
+     "c": "59,90 €",
+     "u": "https://www.ikea.com/sk/sk/p/lindbyn-zrkadlo-zlata-90485597/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      2.74,
+      1.5,
+      3.22
+     ],
+     [
+      1.872,
+      0.995,
+      1.49
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.4,
+      2.45
+     ],
+     [
+      3.094,
+      1.005,
+      1.381
+     ]
+    ],
+    "Posteľ": [
+     [
+      2.55,
+      1.45,
+      2.45
+     ],
+     [
+      1.713,
+      0.641,
+      0.823
+     ]
+    ],
+    "Stôl": [
+     [
+      1.35,
+      1.35,
+      1.25
+     ],
+     [
+      1.803,
+      0.942,
+      3.155
+     ]
+    ]
+   }
+  },
+  "D4": {
+   "nazov": "Zostava FANO podľa náčrtu",
+   "cena": "802,98 €",
+   "pozn": "Bez podlahy a dekorácií. Posteľ a stolička ostávajú.",
+   "rozmer": [
+    3.66,
+    3.4
+   ],
+   "stred": [
+    1.83,
+    1.3,
+    1.7
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa FANO 73",
+     "c": "279,00 €",
+     "u": "https://www.moebelix.sk/p/skrina-s-otocnymi-dverami-fano-dekor-kasmir-dub-001803073507"
+    },
+    {
+     "n": "Písací stôl FANO 120",
+     "c": "129,00 €",
+     "u": "https://www.moebelix.sk/p/pisaci-stolik-fano-s-120-cm-dekor-kasmir-dub-001803073501"
+    },
+    {
+     "n": "Regál FANO 120 cm",
+     "c": "93,99 €",
+     "u": "https://www.moebelix.sk/p/regal-fano-dekor-kasmir-dub-001803073505"
+    },
+    {
+     "n": "Komoda FANO 73",
+     "c": "119,00 €",
+     "u": "https://www.moebelix.sk/p/komoda-fano-dekor-kasmir-dub-001803073509"
+    },
+    {
+     "n": "Regál FANO 64 cm",
+     "c": "62,99 €",
+     "u": "https://www.moebelix.sk/p/regal-fano-dekor-kasmir-dub-001803073506"
+    },
+    {
+     "n": "Koberec MARCUS 160 × 230",
+     "c": "119,00 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-marcus-3-160-230cm-003958012301"
+    },
+    {
+     "n": "Podlaha Jagendorf, 15 balení (Hornbach)",
+     "c": "378,30 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.56,
+      1.55,
+      2.95
+     ],
+     [
+      1.976,
+      1.057,
+      1.833
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.55,
+      2.3
+     ],
+     [
+      1.996,
+      0.962,
+      1.768
+     ]
+    ],
+    "Od stola": [
+     [
+      2.74,
+      1.5,
+      3.22
+     ],
+     [
+      1.872,
+      0.995,
+      1.49
+     ]
+    ],
+    "Kútik": [
+     [
+      1.45,
+      1.4,
+      2.45
+     ],
+     [
+      3.094,
+      1.005,
+      1.381
+     ]
+    ],
+    "Posteľ": [
+     [
+      2.55,
+      1.45,
+      2.45
+     ],
+     [
+      1.713,
+      0.641,
+      0.823
+     ]
+    ],
+    "Stôl": [
+     [
+      1.35,
+      1.35,
+      1.25
+     ],
+     [
+      1.803,
+      0.942,
+      3.155
      ]
     ]
    }
