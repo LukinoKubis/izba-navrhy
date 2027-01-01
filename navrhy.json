@@ -54,7 +54,8 @@
      "id": "F",
      "nazov": "F: Toaletný kútik s LED zrkadlom",
      "navrhy": [
-      "F1"
+      "F1",
+      "F2"
      ]
     }
    ]
@@ -2039,6 +2040,143 @@
      "n": "Tapeta Caselio Linen, svetlosivá, 2 rolky (Hornbach)",
      "c": "139,90 €",
      "u": "https://www.hornbach.sk/p/vliesova-tapeta-caselio-linen-edition-ii-textilny-vzhlad-gris-clair-0-53-x-10-05-m/12726799/"
+    },
+    {
+     "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
+     "c": "428,74 €",
+     "u": "https://www.hornbach.sk/p/vinylova-podlaha-5-0-spc-rigid-jagendorf/10736593/"
+    }
+   ],
+   "kamery": {
+    "Od dverí": [
+     [
+      3.2,
+      1.58,
+      3.08
+     ],
+     [
+      2.018,
+      0.999,
+      1.574
+     ]
+    ],
+    "Od balkóna": [
+     [
+      0.16,
+      1.58,
+      2.55
+     ],
+     [
+      2.035,
+      1.17,
+      1.989
+     ]
+    ],
+    "Od radiátora": [
+     [
+      0.32,
+      1.42,
+      0.8
+     ],
+     [
+      2.073,
+      1.195,
+      1.736
+     ]
+    ],
+    "Kútik": [
+     [
+      2.3,
+      1.45,
+      1.95
+     ],
+     [
+      3.902,
+      0.851,
+      0.913
+     ]
+    ],
+    "Posteľ": [
+     [
+      3.45,
+      1.5,
+      2.55
+     ],
+     [
+      2.333,
+      0.884,
+      1.01
+     ]
+    ],
+    "Skriňa": [
+     [
+      1.05,
+      1.5,
+      1.75
+     ],
+     [
+      3.018,
+      1.242,
+      1.996
+     ]
+    ],
+    "Televízor": [
+     [
+      2.75,
+      1.78,
+      0.98
+     ],
+     [
+      1.736,
+      1.157,
+      2.588
+     ]
+    ]
+   }
+  },
+  "F2": {
+   "nazov": "Teplý kašmír",
+   "cena": "930,98 €",
+   "pozn": "Bez podlahy, tapety, televízora a dekorácií. Posteľ a nočné stolíky ostávajú.",
+   "rozmer": [
+    4.54,
+    3.21
+   ],
+   "stred": [
+    2.27,
+    1.3,
+    1.926
+   ],
+   "nabytok": [
+    {
+     "n": "Skriňa NESSIE 150 × 213, zrkadlo",
+     "c": "485,00 €",
+     "u": "https://najlepsinabytok.sk/satnikova-skrina-nessie-3d-kasmir-zrkadlo-150cm"
+    },
+    {
+     "n": "Toaletný stolík NESSIE + LED zrkadlo",
+     "c": "144,00 €",
+     "u": "https://najlepsinabytok.sk/toaletny-stolik-nessie-kremovy-zlaty-zrkadlo-led-okruhle"
+    },
+    {
+     "n": "Taburetka BALI, tmavosivá",
+     "c": "26,99 €",
+     "u": "https://www.moebelix.sk/p/based-taburetka-bali-tmavosiv-000277002701"
+    },
+    {
+     "n": "Závesný TV stolík NESSIE 180",
+     "c": "170,00 €",
+     "u": "https://najlepsinabytok.sk/zavesny-tv-stolik-nessie-kremovy-zlata-lista-180cm"
+    },
+    {
+     "n": "Koberec FUZZY 3, 160 × 230, sivý",
+     "c": "104,99 €",
+     "u": "https://www.moebelix.sk/p/tkany-koberec-fuzzy-3-160-230cm-siv-007759043902"
+    },
+    {
+     "n": "Tapeta Heritage Uni, biela látka, 2 rolky (Hornbach)",
+     "c": "95,12 €",
+     "u": "https://www.hornbach.sk/p/vliesova-tapeta-uni-biela-10-05x0-53m-heritage/12054333/"
     },
     {
      "n": "Podlaha Jagendorf, 17 balení (Hornbach)",
