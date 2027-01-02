@@ -308,6 +308,11 @@ const eye = 1.55
 function limit(pos) {
   const [w,d] = design.rozmer
   pos.set(clamp(pos.x,.2,w-.2),eye,clamp(pos.z,.2,d-.2))
+  if(design.vyklenok) { // solid corner: push out along the shorter way
+    const x = design.vyklenok[0]-.15, z = design.vyklenok[3]+.15
+    if(pos.x>x && pos.z<z) pos.x-x<z-pos.z ? pos.x = x : pos.z = z
+  }
+  if(design.sikmina) pos.y = Math.min(eye,design.sikmina[0]+design.sikmina[1]*pos.z-.12) // duck under the slope
   return pos
 }
 function mode(top) {

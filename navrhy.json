@@ -171,9 +171,9 @@
   "K_za-ssiv.glb": "968b30cc",
   "K_za-ssiv_den.webp": "3a08fbeb",
   "K_za-ssiv_vecer.webp": "fdb7401c",
-  "K_zaklad.glb": "4d21611e",
-  "K_zaklad_den.webp": "3f0bcc81",
-  "K_zaklad_vecer.webp": "029b2bcc"
+  "K_zaklad.glb": "461679bb",
+  "K_zaklad_den.webp": "dfe88091",
+  "K_zaklad_vecer.webp": "a6e8346a"
  },
  "izby": [
   {
@@ -3363,13 +3363,23 @@
    "cena": "",
    "pozn": "Vyber si stenu za telkou, skriňu a stenu za posteľou, súčet sa prepočíta. Nie je v ňom podlaha, televízor, dekorácie, tyč na závesy, lepidlo, montáž ani náter dverí a okna. Posteľ, nočné stolíky a zostava Opulent Jacquard sú vaše.",
    "rozmer": [
-    3.66,
-    3.4
+    4.54,
+    3.21
+   ],
+   "sikmina": [
+    1.26,
+    0.694
+   ],
+   "vyklenok": [
+    3.86,
+    4.54,
+    0,
+    0.55
    ],
    "stred": [
-    1.83,
+    2.27,
     1.3,
-    1.7
+    1.605
    ],
    "kamery": {
     "Od dverí": [
