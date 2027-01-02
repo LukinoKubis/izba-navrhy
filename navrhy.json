@@ -3185,7 +3185,7 @@
   "K": {
    "nazov": "Poskladaj si spálňu",
    "cena": "",
-   "pozn": "Vyber si stenu za telkou, skriňu a stenu za posteľou, súčet sa prepočíta. Nie je v ňom podlaha, televízor, dekorácie, lepidlo, montáž ani náter dverí a okna. Posteľ a nočné stolíky ostávajú.",
+   "pozn": "Vyber si stenu za telkou, skriňu a stenu za posteľou, súčet sa prepočíta. Nie je v ňom podlaha, televízor, dekorácie, tyč na závesy, lepidlo, montáž ani náter dverí a okna. Posteľ, nočné stolíky a zostava Opulent Jacquard sú vaše.",
    "rozmer": [
     3.66,
     3.4
@@ -3289,12 +3289,6 @@
      "e": 94.99
     },
     {
-     "n": "Závesy Solar béžové, 2 ks 140 × 245",
-     "c": "55,98 €",
-     "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-bezovy/10166514/",
-     "e": 55.98
-    },
-    {
      "n": "LED pás 10 m, teplá biela (Hornbach)",
      "c": "33,50 €",
      "u": "https://www.hornbach.sk/p/led-pasik-set-paulmann-78974-sada10-m-1920-lm-3000-k-tepla-biela/6406888/",
@@ -3314,6 +3308,18 @@
      "nazov": "Stena za telkou",
      "pohlad": "Televízor",
      "moznosti": [
+      {
+       "id": "calun",
+       "nazov": "Čalúnené panely",
+       "nabytok": [
+        {
+         "n": "Panely Mollis, krémová taupe, 17 ks (Hornbach)",
+         "c": "194,65 €",
+         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
+         "e": 194.65
+        }
+       ]
+      },
       {
        "id": "ram",
        "nazov": "Svetlá ľanová tapeta",
@@ -3335,18 +3341,6 @@
          "c": "147,00 €",
          "u": "https://www.hornbach.sk/p/akusticky-panel-2600x560x18-mm-dub-natur/12021858/",
          "e": 147.0
-        }
-       ]
-      },
-      {
-       "id": "calun",
-       "nazov": "Čalúnené panely",
-       "nabytok": [
-        {
-         "n": "Panely Mollis, krémová taupe, 17 ks (Hornbach)",
-         "c": "194,65 €",
-         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
-         "e": 194.65
         }
        ]
       },
@@ -3521,6 +3515,18 @@
      "pohlad": "Posteľ",
      "moznosti": [
       {
+       "id": "pk",
+       "nazov": "Svetlé čalúnené panely",
+       "nabytok": [
+        {
+         "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
+         "c": "229,00 €",
+         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
+         "e": 229.0
+        }
+       ]
+      },
+      {
        "id": "krem",
        "nazov": "Svetlá ľanová tapeta",
        "nabytok": [
@@ -3569,18 +3575,6 @@
        ]
       },
       {
-       "id": "pk",
-       "nazov": "Svetlé čalúnené panely",
-       "nabytok": [
-        {
-         "n": "Panely Mollis, krémová taupe, 20 ks (Hornbach)",
-         "c": "229,00 €",
-         "u": "https://www.hornbach.sk/p/caluneny-panel-mollis-fancy-kremova-taupe-30x60-cm/10533342/",
-         "e": 229.0
-        }
-       ]
-      },
-      {
        "id": "pt",
        "nazov": "Tmavšie čalúnené panely",
        "nabytok": [
@@ -3601,16 +3595,16 @@
      "pohlad": "Od radiátora",
      "moznosti": [
       {
-       "id": "biela",
-       "nazov": "Biele",
-       "nabytok": [],
-       "farba": "#f1efea"
-      },
-      {
        "id": "kasmir",
        "nazov": "Kašmírové",
        "nabytok": [],
        "farba": "#d3c6b6"
+      },
+      {
+       "id": "biela",
+       "nazov": "Biele",
+       "nabytok": [],
+       "farba": "#f1efea"
       },
       {
        "id": "antracit",
@@ -3622,6 +3616,138 @@
        "id": "drevo",
        "nazov": "Drevo ako teraz",
        "nabytok": []
+      }
+     ]
+    },
+    {
+     "id": "bi",
+     "nazov": "Posteľ",
+     "pohlad": "Posteľ",
+     "moznosti": [
+      {
+       "id": "op",
+       "nazov": "Vaša zostava Opulent Jacquard",
+       "nabytok": [
+        {
+         "n": "Obliečky Opulent Jacquard",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/svetlohnede-obliecky-na-dvojlozko-zo-zakara-200x200-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        },
+        {
+         "n": "Vankúše Opulent Jacquard 50 × 75, 2 ks",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/zakarove-obliecky-na-vankuse-v-suprave-2-ks-50x75-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        },
+        {
+         "n": "Pled Opulent Jacquard 240 × 260",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/bezovy-presivany-pled-zo-zakara-240x260-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        }
+       ]
+      },
+      {
+       "id": "opb",
+       "nazov": "Biele obliečky a váš pled",
+       "nabytok": [
+        {
+         "n": "Vankúše Opulent Jacquard 50 × 75, 2 ks",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/zakarove-obliecky-na-vankuse-v-suprave-2-ks-50x75-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        },
+        {
+         "n": "Pled Opulent Jacquard 240 × 260",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/bezovy-presivany-pled-zo-zakara-240x260-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        }
+       ]
+      },
+      {
+       "id": "hot",
+       "nazov": "Biele s hnedosivým pásom",
+       "nabytok": []
+      },
+      {
+       "id": "ant",
+       "nazov": "Biele s antracitovým pásom",
+       "nabytok": []
+      }
+     ]
+    },
+    {
+     "id": "za",
+     "nazov": "Závesy",
+     "pohlad": "Od dverí",
+     "moznosti": [
+      {
+       "id": "op",
+       "nazov": "Vaše závesy Opulent Jacquard",
+       "nabytok": [
+        {
+         "n": "Závesy Opulent Jacquard, 2 ks 168 × 229",
+         "c": "máte doma",
+         "u": "https://www.bonami.sk/p/bezove-zavesy-v-suprave-2-ks-zo-zakara-168x229-cm-opulent-jacquard-catherine-lansfield",
+         "e": 0,
+         "bez": 1
+        }
+       ]
+      },
+      {
+       "id": "bez",
+       "nazov": "Závesy béžové",
+       "nabytok": [
+        {
+         "n": "Závesy Solar béžové, 2 ks 140 × 245",
+         "c": "55,98 €",
+         "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-bezovy/10166514/",
+         "e": 55.98
+        }
+       ]
+      },
+      {
+       "id": "siv",
+       "nazov": "Závesy sivé",
+       "nabytok": [
+        {
+         "n": "Závesy Solar sivé, 2 ks 140 × 245",
+         "c": "55,98 €",
+         "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sivy/10166628/",
+         "e": 55.98
+        }
+       ]
+      },
+      {
+       "id": "ssiv",
+       "nazov": "Závesy svetlosivé",
+       "nabytok": [
+        {
+         "n": "Závesy Solar svetlosivé, 2 ks 140 × 245",
+         "c": "55,98 €",
+         "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-svetlosivy/10299403/",
+         "e": 55.98
+        }
+       ]
+      },
+      {
+       "id": "samp",
+       "nazov": "Závesy šampaň",
+       "nabytok": [
+        {
+         "n": "Závesy Solar šampaň, 2 ks 140 × 245",
+         "c": "55,98 €",
+         "u": "https://www.hornbach.sk/p/zaves-solevito-solar-140x245-cm-sampan/10166533/",
+         "e": 55.98
+        }
+       ]
       }
      ]
     }
