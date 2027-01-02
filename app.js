@@ -245,7 +245,7 @@ async function load(slot,id) {
   report(0)
   const sizes = [4e6,250000,250000], counts = [0,0,0]
   async function download(suffix,i) {
-    const response = await fetch('./modely/'+encodeURIComponent(id)+suffix,{signal})
+    const response = await fetch('./modely/'+encodeURIComponent(id)+suffix+'?v='+(data.verzie?.[id+suffix] || ''),{signal})
     if(!response.ok) throw Error(response.status)
     sizes[i] = +response.headers.get('content-length') || sizes[i]
     const reader = response.body.getReader(), chunks = []
@@ -506,7 +506,7 @@ function panel(show) {
 $('#prices').onclick = ()=>panel($('#panel').hidden)
 $('#close').onclick = ()=>panel(false)
 $('#photos').onclick = ()=>{
-  const code = $('#code').textContent, url = `./kolaze/${code}.webp`, img = $('#gallery img')
+  const code = $('#code').textContent, url = `./kolaze/${code}.webp?v=${data.verzie?.[code+'.webp'] || ''}`, img = $('#gallery img')
   $('#gname').textContent = `${code} ${$('#name').textContent}`
   $('#gallery a').href = url
   if(img.getAttribute('src')!==url) { img.removeAttribute('src'); img.src = url }
